@@ -373,6 +373,7 @@ export const ignoreForNow: (string | ((file: string) => boolean))[] = [
   "palace_of_the_sultan_elephant_spawner_toggle_on_sul",
   "palace_of_the_sultan_elephant_spawner_sul",
   "chamber_of_commerce_ability_fre",
+  "market_trader_resource_setting_fre", // toggle without any name, icon or description
   "guild_hall_collect_resources_fre",
   "toggle_guild_hall_resource",
   "influence_elzbach_palace_hre",
