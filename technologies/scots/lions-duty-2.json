@@ -12,10 +12,9 @@
   "description": "Infantry gain 1 armor when near Landmarks, Keeps, Tower Houses, and Stone Wall Towers.",
   "classes": [
     "military_upgrade",
-    "scar_castle_age_upgrade",
+    "scar_feudal_age_upgrade",
     "scar_military_upgrade",
     "scar_nontiered_upgrade",
-    "scar_rogue_exclude",
     "scots_upgrade"
   ],
   "displayClasses": [
@@ -35,5 +34,10 @@
     "mustering-hall"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/lions-duty-2.png",
+  "nameCN": "狮之义务",
+  "descriptionCN": "步兵在地标、城堡、塔楼和石墙塔附近时获得 1 护甲。",
+  "displayClassesCN": [
+    "低地科技"
+  ],
   "effects": []
 }

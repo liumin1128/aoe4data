@@ -23,6 +23,9 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/abilities/ability-first-strike-1.png",
+  "nameCN": "先发制人",
+  "descriptionCN": "索法迪勇士和索法迪火枪手脱离潜行状态后的首次攻击造成双倍伤害。",
+  "displayClassesCN": [],
   "effects": [
     {
       "property": "meleeAttack",

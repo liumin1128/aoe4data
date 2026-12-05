@@ -9,7 +9,7 @@
   "civs": [
     "sco"
   ],
-  "description": "Call upon Border Reivers and recruit 12 to the Mustering Hall. Can only be used once.",
+  "description": "Call upon Border Reivers and recruit 10 to the Mustering Hall. Can only be used once.",
   "classes": [
     "technology",
     "summon"
@@ -33,11 +33,16 @@
     "three-loch-lookout"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/muster-border-reivers-3.png",
+  "nameCN": "集合边境劫掠者",
+  "descriptionCN": "召集边境劫掠者，并将 10 招募至集合厅。仅可使用一次。",
+  "displayClassesCN": [
+    "皇家召集"
+  ],
   "effects": [],
   "recruits": [
     {
       "item": "units/border-reiver",
-      "count": 12
+      "count": 10
     }
   ]
 }

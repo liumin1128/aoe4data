@@ -9,7 +9,7 @@
   "civs": [
     "vik"
   ],
-  "description": "Complete this Saga by constructing the Gullinn Temple Landmark.\nSaga reward: Sacred Groves produce Berserkers 15% faster.",
+  "description": "Complete this Saga by constructing the Gullinn Temple Landmark.\nSaga reward: Sacred Groves produce Berserkers 10% faster.",
   "classes": [
     "technology",
     "saga"
@@ -31,6 +31,11 @@
     "saga-pillars"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-dreki-saga-1.png",
+  "nameCN": "龙船萨迦",
+  "descriptionCN": "建造古林神庙地标以完成此萨迦。\n萨迦奖励：神圣树林产出狂战士的速度提升 10% 。",
+  "displayClassesCN": [
+    "信息"
+  ],
   "active": "always",
   "auraRange": 0,
   "effects": []

@@ -9,7 +9,7 @@
   "civs": [
     "jin"
   ],
-  "description": "Grants the ability to plant a Flower Garden which improves the gather rate of Villagers and the attack speed of non-siege military units as long as they are in the Flower Garden.\nSpawns 3 Grassland Posts. Only one Grassland may be constructed on these Grassland Posts.",
+  "description": "Grants the ability to plant a Flower Garden which improves the gather rate of Villagers and the attack speed of non-siege military units as long as they are in the Flower Garden.",
   "classes": [
     "age1_landmark1",
     "audio_production_landmark",
@@ -39,6 +39,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/flower-pagoda-1.png",
+  "nameCN": "花塔",
+  "descriptionCN": "可种植花园，只要身处其中，村民的采集速度和非攻城军事单位的攻击速度都会得到提升。",
+  "displayClassesCN": [
+    "第二时代：经济地标"
+  ],
   "hitpoints": 5000,
   "weapons": [],
   "armor": [

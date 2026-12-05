@@ -47,6 +47,12 @@
     "mercenary-house"
   ],
   "icon": "https://data.aoe4world.com/images/units/camel-archer-2.png",
+  "nameCN": "骆驼射手",
+  "descriptionCN": "高机动性且耐久的远程单位。\n+对长矛兵有伤害加成\n-高成本\n\n可以购买的雇佣兵，每 2 个单位一组，共需消耗 440 橄榄油。\n\n此雇佣兵只能在建有提供该单位的中立贸易站附近的雇佣兵营房中购买。该单位在贸易站出现的几率为 20%。",
+  "displayClassesCN": [
+    "轻型远程骑兵、骆驼",
+    "Camel"
+  ],
   "hitpoints": 150,
   "weapons": [
     {
@@ -81,8 +87,7 @@
             "class": [
               [
                 "light",
-                "gunpowder",
-                "infantry"
+                "gunpowder"
               ]
             ]
           },

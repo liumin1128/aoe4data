@@ -9,7 +9,7 @@
   "civs": [
     "tug"
   ],
-  "description": "Produces cavalry military units.",
+  "description": "Produces melee cavalry units.",
   "classes": [
     "building",
     "military_only_production",
@@ -36,6 +36,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/stable-2.png",
+  "nameCN": "马厩",
+  "descriptionCN": "可生产近战骑兵单位。",
+  "displayClassesCN": [
+    "军事建筑"
+  ],
   "hitpoints": 1500,
   "weapons": [],
   "armor": [

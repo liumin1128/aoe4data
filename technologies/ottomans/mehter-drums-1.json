@@ -9,7 +9,7 @@
   "civs": [
     "ot"
   ],
-  "description": "Spawn 2 Mehter at the Landmark Town Center. Mehters increase move speed to units in the same formation by +15%.",
+  "description": "Spawn 2 Mehter at the Landmark Town Center. Mehters increase move speed to units affected by Mehter Drums or in the same formation by +15%.",
   "classes": [
     "military_upgrade",
     "ottoman_upgrade",
@@ -32,6 +32,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/technologies/mehter-drums-1.png",
+  "nameCN": "奥斯曼军乐队战鼓",
+  "descriptionCN": "在地标城镇中心生成 2 名梅赫特。梅赫特可使受梅赫特战鼓影响或处于同一阵型的单位移动速度提升 +15%。",
+  "displayClassesCN": [
+    "帝国议会"
+  ],
   "effects": [
     {
       "property": "moveSpeed",

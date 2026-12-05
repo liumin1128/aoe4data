@@ -12,10 +12,9 @@
   "description": "Cateran increases the movement speed of infantry by 15%. Infantry heal for 1 health per second in Stealth Forests while out of combat.",
   "classes": [
     "military_upgrade",
-    "scar_castle_age_upgrade",
+    "scar_feudal_age_upgrade",
     "scar_military_upgrade",
     "scar_nontiered_upgrade",
-    "scar_rogue_exclude",
     "scots_upgrade"
   ],
   "displayClasses": [
@@ -35,5 +34,10 @@
     "mustering-hall"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/caterans-trail-2.png",
+  "nameCN": "卡特蓝的足迹",
+  "descriptionCN": "卡特蓝技能使步兵移动速度提升 15% 。步兵在浓密森林中脱离战斗时每秒恢复 1 生命值。",
+  "displayClassesCN": [
+    "高地科技"
+  ],
   "effects": []
 }

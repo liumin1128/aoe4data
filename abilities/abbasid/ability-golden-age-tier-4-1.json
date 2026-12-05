@@ -9,7 +9,7 @@
   "civs": [
     "ab"
   ],
-  "description": "50 Structures: Traders generates +20% gold.",
+  "description": "50 Structures: Traders generate +20% gold.",
   "classes": [],
   "displayClasses": [],
   "costs": {
@@ -24,6 +24,9 @@
     "house-of-wisdom"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-golden-age-tier-4.png",
+  "nameCN": "黄金时代阶层 4",
+  "descriptionCN": "50 建筑：商人产生的黄金 +20%。",
+  "displayClassesCN": [],
   "active": "always",
   "auraRange": 12.5,
   "effects": [],

@@ -9,7 +9,7 @@
   "civs": [
     "ma"
   ],
-  "description": "Enter Stealth for 30 seconds.\nWhile in Stealth, units are invisible until they are revealed by enemy Scouts, Outposts, Landmark Town Centers, or they engage in combat.",
+  "description": "Enter Stealth for 30 seconds.\nWhile in Stealth, units are invisible until they are revealed by enemy Scouts, Outposts, Landmark Town Centers, Stone Wall Towers, or they engage in combat.",
   "classes": [],
   "displayClasses": [],
   "costs": {
@@ -22,6 +22,9 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/abilities/ability-activate-stealth-1.png",
+  "nameCN": "激活潜行",
+  "descriptionCN": "进入匿踪状态，持续 30 秒。\n单位在匿踪时将保持隐身，除非被敌方侦察兵、哨站、地标城镇中心、石墙塔发现，或参与战斗时被揭示。",
+  "displayClassesCN": [],
   "active": "manual",
   "auraRange": 0,
   "cooldown": 30,

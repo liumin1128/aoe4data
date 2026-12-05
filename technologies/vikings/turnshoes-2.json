@@ -9,7 +9,7 @@
   "civs": [
     "vik"
   ],
-  "description": "Increases Melee Infantry movement speed by +15% and charge damage by +30%.",
+  "description": "Increases Melee Infantry movement speed by +15% and charge damage by +20%.",
   "classes": [
     "military_upgrade",
     "scar_feudal_age_upgrade",
@@ -35,5 +35,10 @@
     "baugr-fort"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/turnshoes-2.png",
+  "nameCN": "轻便鞋",
+  "descriptionCN": "使近战步兵的移动速度提升 +15% ，冲锋伤害提升 +20% 。",
+  "displayClassesCN": [
+    "近战步兵科技"
+  ],
   "effects": []
 }

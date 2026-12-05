@@ -39,13 +39,19 @@
     "stone": 0,
     "gold": 350,
     "total": 600,
-    "popcap": 4,
+    "popcap": 3,
     "time": 40
   },
   "producedBy": [
     "siege-workshop"
   ],
   "icon": "https://data.aoe4world.com/images/units/ballista-elephant-3.png",
+  "nameCN": "弩炮大象",
+  "descriptionCN": "安装在象背上的弩炮能够有效对付近战步兵和打击多个目标。\n+ 高生命值和高护甲\n+ 对近战单位造成额外伤害\n- 移动速度慢",
+  "displayClassesCN": [
+    "重装骑兵，大象",
+    "Elephant"
+  ],
   "hitpoints": 400,
   "weapons": [
     {
@@ -70,7 +76,7 @@
             ]
           },
           "effect": "change",
-          "value": 13,
+          "value": 15,
           "type": "passive"
         },
         {
@@ -105,7 +111,7 @@
   "armor": [
     {
       "type": "melee",
-      "value": 2
+      "value": 4
     },
     {
       "type": "ranged",

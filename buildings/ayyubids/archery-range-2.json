@@ -9,7 +9,7 @@
   "civs": [
     "ay"
   ],
-  "description": "Produces ranged infantry units.",
+  "description": "Produces ranged units.",
   "classes": [
     "archery_range",
     "building",
@@ -38,6 +38,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/archery-range-2.png",
+  "nameCN": "靶场",
+  "descriptionCN": "可生产远程单位。",
+  "displayClassesCN": [
+    "军事建筑"
+  ],
   "hitpoints": 1500,
   "weapons": [],
   "armor": [

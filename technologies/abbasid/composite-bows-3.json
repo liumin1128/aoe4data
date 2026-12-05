@@ -15,8 +15,7 @@
     "ayyubid_cmp_upgrade",
     "scar_castle_age_upgrade",
     "scar_military_upgrade",
-    "scar_nontiered_upgrade",
-    "scar_rogue_exclude"
+    "scar_nontiered_upgrade"
   ],
   "displayClasses": [
     "Archer Technology"
@@ -35,6 +34,11 @@
     "house-of-wisdom"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/composite-bows-3.png",
+  "nameCN": "复合弓",
+  "descriptionCN": "弓兵的攻击速度 +33%。",
+  "displayClassesCN": [
+    "步弓手科技"
+  ],
   "effects": [
     {
       "property": "attackSpeed",

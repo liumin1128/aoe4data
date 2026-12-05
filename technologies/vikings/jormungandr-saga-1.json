@@ -31,6 +31,11 @@
     "saga-pillars"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-jormungandr-saga-1.png",
+  "nameCN": "巨蛇萨迦",
+  "descriptionCN": "通过商人或贸易船获得 1000 黄金来完成本萨迦。\n萨迦奖励：船只与攻城武器成本降低 8% 。",
+  "displayClassesCN": [
+    "信息"
+  ],
   "active": "always",
   "auraRange": 0,
   "effects": []

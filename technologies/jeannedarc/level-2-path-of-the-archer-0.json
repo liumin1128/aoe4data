@@ -27,6 +27,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/abilities/ability-path-of-the-archer-1.png",
+  "nameCN": "步弓手之路",
+  "descriptionCN": "等级 2 选项\n\n贞德选择了步弓手之路，装备弓后能从远处攻击敌人。\n获得神圣之箭能力，可对单一目标造成高伤害。\n\n需要 500 经验值。",
+  "displayClassesCN": [
+    "英雄升级选择"
+  ],
   "active": "always",
   "auraRange": 0.0025,
   "effects": []

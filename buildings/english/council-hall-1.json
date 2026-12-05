@@ -9,7 +9,7 @@
   "civs": [
     "en"
   ],
-  "description": "Acts as an Archery Range with all units and technologies. Works +100% faster.\nLongbowmen produced from this landmark are -5% cheaper.",
+  "description": "Acts as an Archery Range with all units and technologies. Works +100% faster.\nUnits produced from this landmark are -10% cheaper.",
   "classes": [
     "age1_landmark2",
     "audio_production_landmark",
@@ -39,6 +39,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/council-hall-1.png",
+  "nameCN": "议会厅",
+  "descriptionCN": "可作为靶场使用，可训练靶场的所有单位并研究其全部科技。工作速度 +100%。\n由此地标生产的单位成本 -10%。",
+  "displayClassesCN": [
+    "第二时代：军事地标"
+  ],
   "hitpoints": 5000,
   "weapons": [],
   "armor": [

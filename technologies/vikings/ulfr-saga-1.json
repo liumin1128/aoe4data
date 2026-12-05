@@ -31,6 +31,11 @@
     "saga-pillars"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-ulfr-saga-1.png",
+  "nameCN": "乌尔弗萨迦",
+  "descriptionCN": "通过招募 25 名步兵来完成本萨迦。\n萨迦奖励：步兵获得 +5 火把伤害与 +1 格火把攻击射程。",
+  "displayClassesCN": [
+    "信息"
+  ],
   "active": "always",
   "auraRange": 0,
   "effects": []

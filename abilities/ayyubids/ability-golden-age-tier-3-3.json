@@ -24,6 +24,9 @@
     "house-of-wisdom"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-golden-age-tier-3.png",
+  "nameCN": "黄金时代阶层 3",
+  "descriptionCN": "30 建筑：生产速度 +20%",
+  "displayClassesCN": [],
   "active": "always",
   "auraRange": 12.5,
   "effects": [

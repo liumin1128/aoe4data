@@ -9,7 +9,7 @@
   "civs": [
     "vik"
   ],
-  "description": "The Longhouse becomes a Food dropoff and adds two workable vegetable fields that can be gathered from 50% faster than a farm. Increases Longhouse health by 500.\nLimited to 6 Farmstead upgraded Longhouses.",
+  "description": "The Longhouse becomes a Food dropoff and adds two workable vegetable fields that can be gathered from 45% faster than a farm. Increases Longhouse health by 500.\nLimited to 6 Farmstead upgraded Longhouses.",
   "classes": [
     "emplacement_upgrade",
     "vikings_upgrade"
@@ -31,6 +31,11 @@
     "longhouse"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/farmstead-1.png",
+  "nameCN": "农庄",
+  "descriptionCN": "长屋变为食物收集点，并新增两块可采集的蔬菜田，采集速度比农田快 45%。长屋生命值提升 500。\n农庄升级长屋最多限 6 座。",
+  "displayClassesCN": [
+    "长屋升级"
+  ],
   "effects": [
     {
       "property": "hitpoints",

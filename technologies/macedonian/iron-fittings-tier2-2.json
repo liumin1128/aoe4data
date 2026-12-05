@@ -35,5 +35,10 @@
     "varangian-arsenal"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/iron-fittings-tier2-2.png",
+  "nameCN": "铁制配件 (2/6)",
+  "descriptionCN": "所有攻城单位的生命值提升 5%。\n\n在封建时代、城堡时代和帝王时代各可研究两次，共计 6 次。",
+  "displayClassesCN": [
+    "攻城科技 2/6"
+  ],
   "effects": []
 }

@@ -9,7 +9,7 @@
   "civs": [
     "zx"
   ],
-  "description": "Produces cavalry military units.\nGenerates tax each time a unit or research is produced.",
+  "description": "Produces melee cavalry units.\nGenerates tax each time a unit or research is produced.",
   "classes": [
     "building",
     "military_only_production",
@@ -36,6 +36,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/stable-2.png",
+  "nameCN": "马厩",
+  "descriptionCN": "可生产近战骑兵单位。\n每当生产单位或进行研究时都会产生税收。",
+  "displayClassesCN": [
+    "军事建筑"
+  ],
   "hitpoints": 1500,
   "weapons": [],
   "armor": [

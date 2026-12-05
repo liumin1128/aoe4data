@@ -42,13 +42,19 @@
     "stable"
   ],
   "icon": "https://data.aoe4world.com/images/units/raider-elephant-3.png",
-  "hitpoints": 285,
+  "nameCN": "老练突袭大象",
+  "descriptionCN": "迅捷大象，擅长突袭、侧翼攻击和克制远程单位。可以使用践踏能力绕过任何单位，在一片区域内造成伤害。\n+ 高生命值\n+ 移动速度快\n+ 冲锋距离更远\n- 会受到长矛兵克制",
+  "displayClassesCN": [
+    "轻装骑兵，大象",
+    "Elephant"
+  ],
+  "hitpoints": 275,
   "weapons": [
     {
       "id": "tusks",
       "name": "Tusks",
       "type": "melee",
-      "damage": 23,
+      "damage": 21,
       "speed": 2.375,
       "range": {
         "min": 0,
@@ -65,7 +71,7 @@
             ]
           },
           "effect": "change",
-          "value": 23,
+          "value": 21,
           "type": "passive"
         },
         {
@@ -78,7 +84,7 @@
             ]
           },
           "effect": "change",
-          "value": 23,
+          "value": 21,
           "type": "passive"
         }
       ],

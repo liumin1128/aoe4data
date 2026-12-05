@@ -26,6 +26,11 @@
     "stone-of-destiny"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-stone-of-destiny-1.png",
+  "nameCN": "封建时代低地地标",
+  "descriptionCN": "低地科技成本降低 50%。",
+  "displayClassesCN": [
+    "低地地标"
+  ],
   "active": "always",
   "auraRange": 12.5,
   "effects": [

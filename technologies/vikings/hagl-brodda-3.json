@@ -9,7 +9,7 @@
   "civs": [
     "vik"
   ],
-  "description": "The Archer unleashes a hail of arrows when attacking, firing 2 additional arrows at random nearby locations that do 3 less damage.",
+  "description": "The Archer unleashes a hail of arrows when attacking, firing 2 additional arrows at random nearby locations that do 4 less damage.",
   "classes": [
     "scar_castle_age_upgrade",
     "scar_military_upgrade",
@@ -33,5 +33,10 @@
     "archery-range"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/hagl-brodda-3.png",
+  "nameCN": "哈格尔·布罗达",
+  "descriptionCN": "弓兵攻击时会射出箭雨，向附近随机位置额外发射 2 支箭，且这些箭造成的伤害降低 4。",
+  "displayClassesCN": [
+    "步弓手科技"
+  ],
   "effects": []
 }

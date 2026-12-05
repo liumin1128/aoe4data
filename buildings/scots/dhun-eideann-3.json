@@ -42,6 +42,12 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/dhun-eideann-3.png",
+  "nameCN": "敦埃丁",
+  "descriptionCN": "配备“七姐妹”加农炮守卫此地。制造火药攻城器械时可节省 100 黄金。火药攻城武器射程提升 1格。",
+  "displayClassesCN": [
+    "第四时代 - 低地防御地标",
+    "Lowlands"
+  ],
   "hitpoints": 6500,
   "weapons": [
     {
@@ -907,16 +913,20 @@
     {
       "type": "ranged",
       "value": 50
+    },
+    {
+      "type": "fire",
+      "value": 5
     }
   ],
   "sight": {
-    "inner_height": 8,
-    "inner_radius": 20,
-    "outer_height": 0,
-    "outer_radius": 25,
-    "base": 25,
-    "line": 25,
-    "height": 8
+    "inner_height": 501,
+    "inner_radius": 40,
+    "outer_height": -15,
+    "outer_radius": 41,
+    "base": 40.97093023255814,
+    "line": 41,
+    "height": 501
   },
   "influences": []
 }

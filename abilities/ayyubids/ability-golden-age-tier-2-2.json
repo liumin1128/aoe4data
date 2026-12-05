@@ -24,6 +24,9 @@
     "house-of-wisdom"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-golden-age-tier-2.png",
+  "nameCN": "黄金时代阶层 2",
+  "descriptionCN": "20 建筑：研究速度 +25%",
+  "displayClassesCN": [],
   "active": "always",
   "auraRange": 12.5,
   "effects": [

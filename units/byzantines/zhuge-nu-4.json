@@ -42,6 +42,11 @@
     "mercenary-house"
   ],
   "icon": "https://data.aoe4world.com/images/units/zhuge-nu-4.png",
+  "nameCN": "精锐诸葛弩手",
+  "descriptionCN": "向敌方单位发射具有巨大伤害潜力的箭矢。\n+ 射速高\n- 对高远程护甲单位无效\n- 会受到骑手克制\n\n可以购买的雇佣兵，每 5 个单位一组，共需消耗 360 橄榄油。\n\n此雇佣兵只能在建有提供该单位的中立贸易站附近的雇佣兵营房中购买。该单位在贸易站出现的几率为 20%。",
+  "displayClassesCN": [
+    "轻型远程步兵"
+  ],
   "hitpoints": 95,
   "weapons": [
     {

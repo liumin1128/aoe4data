@@ -9,7 +9,7 @@
   "civs": [
     "zx"
   ],
-  "description": "Produces ranged infantry units.\nGenerates tax each time a unit or research is produced.",
+  "description": "Produces ranged units.\nGenerates tax each time a unit or research is produced.",
   "classes": [
     "archery_range",
     "building",
@@ -36,6 +36,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/archery-range-2.png",
+  "nameCN": "靶场",
+  "descriptionCN": "可生产远程单位。\n每当生产单位或进行研究时都会产生税收。",
+  "displayClassesCN": [
+    "军事建筑"
+  ],
   "hitpoints": 1500,
   "weapons": [],
   "armor": [

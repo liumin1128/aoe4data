@@ -26,6 +26,11 @@
     "three-loch-lookout"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-three-loch-lookout-3.png",
+  "nameCN": "帝王时代高地地标",
+  "descriptionCN": "已建造多座高地地标，高地科技成本进一步降低 50%。",
+  "displayClassesCN": [
+    "高地地标"
+  ],
   "active": "always",
   "auraRange": 12.5,
   "effects": [

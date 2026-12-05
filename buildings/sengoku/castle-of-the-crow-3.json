@@ -9,7 +9,7 @@
   "civs": [
     "sen"
   ],
-  "description": "Acts as a Castle. Reduces the cost of constructing Castles by 33%. Ranged siege units nearby any Castle gain +10% damage and +1 tiles range.",
+  "description": "Acts as a Castle. Reduces the cost of constructing Castles by 33%. Ranged siege units nearby any Castle gain +20% damage and +1 tiles range.",
   "classes": [
     "age3_landmark2",
     "audio_production_landmark",
@@ -41,6 +41,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/castle-of-the-crow-3.png",
+  "nameCN": "乌城",
+  "descriptionCN": "可作为城堡使用。建造城堡的成本降低 33% 。所有城堡附近的远程攻城单位造成的伤害 +20% ，射程 +1 格。",
+  "displayClassesCN": [
+    "第四时代：防御地标"
+  ],
   "hitpoints": 5500,
   "weapons": [
     {
