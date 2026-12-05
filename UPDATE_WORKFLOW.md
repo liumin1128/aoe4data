@@ -181,18 +181,28 @@ git push origin custom/main
 
 ### 第 6 步：执行构建
 
+构建**不会**自动清理上一次的产物：已删除/改名的条目会以旧 JSON 留在目录里，并被 `getAllItems`
+重新读入 `all*.json`。所以每次发布前都要先 `yarn clean` 再 `yarn parse`：
+
 ```bash
 # 可选：数据量较大时提高 Node 堆内存
 $env:NODE_OPTIONS = '--max-old-space-size=8192'
+
+# 清空生成目录（units/ buildings/ technologies/ upgrades/ abilities/
+# civilizations/ locales/ crucible/ overview/；不会动 images/ 和 source/）
+yarn clean
 
 yarn parse
 ```
 
 构建行为说明：
 
+- `yarn clean` 只删除上表中的生成目录，不删除 `images/`（图标按需增量拷贝）与 `source/`；
 - 默认会把 `source/latest/locale/` 下**所有**有效语言（存在 `cardinal.{code}.ucs`）作为目标语言；
 - 只构建部分语言：`yarn parse --locales zh-hans,en`（`-l` 同义）；
 - 关闭所有翻译产物：`yarn parse --no-translations`（此时 `nameCN` 等字段回退为英文）；
+- `nameCN` / `descriptionCN` / `displayClassesCN` 在**工作区修正（workarounds）之后**由最终的
+  英文值与 `translations["zh-hans"]` 重新推导，workaround 改名/改描述的条目也能得到正确中文；
 - `--essence` 已废弃，`--civ` 已禁止使用。
 
 构建过程中出现的以下日志**属于正常输出**，不影响结果：
@@ -269,7 +279,7 @@ git switch feature/zh-hans-localized-fields
 | `nameCN` / `classesCN` / `descriptionCN` / `overviewCN` | `civilizations/*.json` | 文明 `translations["zh-hans"]` |
 | `__game_version__` / SDK `gameVersion` | 所有产物 meta、`src/sdk` | `source/latest` 的目录名 |
 
-> 若某条目在 `zh-hans` 中没有对应翻译，上述字段回退为英文原文。
+> 若某条目在 `zh-hans` 中没有对应翻译，上述字段回退为最终英文原文（workarounds 之后的值）。
 
 ---
 
@@ -286,6 +296,7 @@ git branch -D custom/main
 git push origin --delete custom/main
 git switch -c custom/main
 git push origin custom/main
+yarn clean
 yarn parse
 git add -A
 git commit -m "build: sync upstream and rebuild data"
@@ -299,6 +310,7 @@ git switch feature/zh-hans-localized-fields
 
 ```powershell
 .\Extract-AOE4Patch.ps1 -GamePath $GamePath -SkipAttrib -SkipIcons
+yarn clean
 yarn parse
 ```
 
@@ -344,6 +356,7 @@ git switch -c custom/main
 git push origin custom/main
 
 # --- 第6-8步：构建、提交、发布 ---
+yarn clean
 yarn parse
 git add -A
 git commit -m "build: update data files from upstream sync"
@@ -383,3 +396,4 @@ custom/main ─────────────────── 与 featur
 | 图标缺失/旧图标 | 未解包 `UIArt.sga`（用了 `-SkipIcons`）。去掉该参数重新执行第 1 步 |
 | `ENOENT … ui/icons/common/orders/cancel.png` | 解包时未加 `-ExtractExtraImages`，`ui/icons` 只有 `races`。加上该参数重新解包（或对 `uiart-raw/ui/icons` 单独执行 `dotnet AOEMods.Essence.CLI.dll rrtex-decode <src> <dest> -b`） |
 | 产物里出现 `(translation not found)` | 解析器已对缺失文本做回退/省略；若仍出现，说明遇到了新的无名称、无描述、无图标的 attrib（多为纯特效控制器），在 `src/attrib/config.ts` 的 `ignoreForNow` 里排除对应文件名 |
+| 已删除/改名的条目仍出现在 `all*.json` | 构建前忘记 `yarn clean`，旧 JSON 被 `getAllItems` 重新读入。执行 `yarn clean && yarn parse` |
