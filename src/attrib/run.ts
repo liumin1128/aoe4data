@@ -512,7 +512,13 @@ async function compile(type: ITEM_TYPES) {
     recordCivBundle(techTree.civOverview, techTree.civ.slug);
     techTree.items.forEach(item => {
       recordItemBundle(item);
-      const toPersist = { ...item };
+      const toPersist: any = { ...item };
+      // Fork addition: derive the inline zh-Hans fields from the final (post-workaround) English
+      // values and translations, so names/descriptions changed by workarounds are reflected.
+      const zhHans = toPersist.translations?.["zh-hans"];
+      toPersist.nameCN = zhHans?.name ?? toPersist.name;
+      toPersist.descriptionCN = zhHans?.description ?? toPersist.description ?? "";
+      toPersist.displayClassesCN = zhHans?.displayClasses ?? toPersist.displayClasses;
       if (toPersist.description) toPersist.description = cleanDescription(toPersist.description);
       if (toPersist.descriptionCN) toPersist.descriptionCN = cleanDescription(toPersist.descriptionCN) ?? toPersist.descriptionCN;
       delete toPersist.translations;
