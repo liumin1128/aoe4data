@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import { Item, ItemTranslation } from "../types/items";
 import { CivInfo, CivTranslation } from "../types/civs";
-import { getTranslation, getTranslationRaw, getTargetLocales, MIN_LOCSTRING_ID, NO_TRANSLATION_FOUND } from "./translations";
+import { getTranslation, getTranslationRaw, getTargetLocales, MIN_LOCSTRING_ID, isMissingTranslation } from "./translations";
 import { cleanDescription } from "../lib/utils/string";
 import { LOCALES } from "../lib/config/locales";
 import rawOverrides from "./locale-overrides.json";
@@ -96,13 +96,13 @@ export function setLocalized(
 
   if (typeof source === "object" && "id" in source) {
     const enText = getTranslation(source.id, source.args ?? [], "en");
-    if (enText !== NO_TRANSLATION_FOUND) item[field] = enText;
+    if (!isMissingTranslation(enText)) item[field] = enText;
 
     if (targetLocales.length > 0) {
       if (!item.translations) item.translations = {};
       for (const locale of targetLocales) {
         const locText = getTranslation(source.id, source.args ?? [], locale);
-        if (locText && locText !== NO_TRANSLATION_FOUND && locText !== enText) {
+        if (!isMissingTranslation(locText) && locText !== enText) {
           if (!item.translations[locale]) item.translations[locale] = {};
           item.translations[locale][field] = locText;
         }
@@ -192,7 +192,7 @@ export function appendLocalized(
     enAppend = source;
   }
 
-  if (enAppend && enAppend !== NO_TRANSLATION_FOUND) {
+  if (!isMissingTranslation(enAppend)) {
     item[field] = item[field] ? `${item[field]}${separator}${enAppend}` : enAppend;
   }
 
@@ -210,7 +210,7 @@ export function appendLocalized(
         locAppend = localizeTextViaOverrides(source, locale) ?? source;
       }
 
-      if (locAppend && locAppend !== NO_TRANSLATION_FOUND) {
+      if (!isMissingTranslation(locAppend)) {
         if (item.translations[locale]?.[field]) {
           item.translations[locale][field] = `${item.translations[locale][field]}${separator}${locAppend}`;
         } else if (!item[field]) {

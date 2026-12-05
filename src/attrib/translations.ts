@@ -80,10 +80,20 @@ export function getTranslationRaw(id: number, locale = "en") {
   return getLocale(locale)?.get(id);
 }
 
-export function getTranslation(id: number, args: any[] = [], locale = "en") {
+export function getTranslation(id: number | undefined, args: any[] = [], locale = "en") {
+  if (id === undefined || id === null) return NO_TRANSLATION_FOUND;
   const translation = getLocale(locale)?.get(id);
   if (!translation) return NO_TRANSLATION_FOUND + ` (${id})`;
   return interpolateString(translation, args);
+}
+
+/**
+ * True when a translated string is missing or is the parser placeholder.
+ * Missing numeric ids carry a " (id)" suffix for debugging, so always use this
+ * helper instead of comparing against NO_TRANSLATION_FOUND directly.
+ */
+export function isMissingTranslation(text?: string | null): boolean {
+  return !text || text.startsWith(NO_TRANSLATION_FOUND);
 }
 
 export function getTranslationFormatter(formatter: TranslationFormatter | number, locale = "en") {

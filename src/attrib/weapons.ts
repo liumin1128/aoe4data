@@ -1,7 +1,7 @@
 import path from "path";
 import fs from "fs";
 import { Weapon } from "../types/items";
-import { getTranslation, getTargetLocales, NO_TRANSLATION_FOUND } from "./translations";
+import { getTranslation, getTargetLocales, isMissingTranslation } from "./translations";
 import { recordWeaponTranslation } from "./localize";
 import { damageMap } from "./parse";
 import { RunContext } from "./run";
@@ -34,12 +34,14 @@ export async function parseWeapon(file: string, context: RunContext): Promise<We
 
   const attribName = file.split("/").pop()!;
   const nameId = weapon.weapon_bag?.ui_name;
-  const name = getTranslation(nameId);
-  const id = name && !name.startsWith(NO_TRANSLATION_FOUND) ? slugify(name) : slugify(attribName);
+  const rawName = getTranslation(nameId);
+  // Weapons without a ui_name fall back to their attrib file name instead of a placeholder
+  const name = isMissingTranslation(rawName) ? attribName : rawName;
+  const id = isMissingTranslation(rawName) ? slugify(attribName) : slugify(rawName);
 
   for (const locale of getTargetLocales()) {
     const locName = getTranslation(nameId, [], locale);
-    if (locName && locName !== NO_TRANSLATION_FOUND && locName !== name) {
+    if (!isMissingTranslation(locName) && locName !== name) {
       recordWeaponTranslation(id, locale, locName);
     }
   }

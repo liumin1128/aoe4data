@@ -426,6 +426,7 @@ export const ignoreForNow: (string | ((file: string) => boolean))[] = [
   "unit_free_dummy_emissary_jin",
 
   // Scots & Vikings
+  "abbey_of_the_isles_fx_control_sco", // pure VFX controller: no name, description, icon or effects
   "three_loch_spawn_behavior_sco",
   "muster_hall_spawn_behavior_sco",
   "muster_hall_influence_sco",
