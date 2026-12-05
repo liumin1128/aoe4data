@@ -67,18 +67,18 @@ cd C:\Users\liumin\Documents\aoe4\aoe4data
 Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 ```
 
-运行解包脚本：
+运行解包脚本（**必须带 `-ExtractExtraImages`**，否则 `ui/icons` 只解码 `races` 一个子目录，构建时会在复制 `ui/icons/common/...` 图标时崩溃）：
 
 ```powershell
 $GamePath = 'D:\SteamLibrary\steamapps\common\Age of Empires IV'
-.\Extract-AOE4Patch.ps1 -GamePath $GamePath
+.\Extract-AOE4Patch.ps1 -GamePath $GamePath -ExtractExtraImages
 ```
 
 脚本会依次完成：
 
 1. `Attrib.sga` → `source/{version}/attrib-raw/rgd/`，再解码为 `source/{version}/attrib/*.json`（数值/属性源数据）；
 2. **全部** `Locale*.sga` → `source/{version}/locale/{lang}/`（当前版本共 26 种语言，含 `zh-hans`）；
-3. `UIArt.sga` → `source/{version}/uiart-raw/`，并把种族图标解码到 `source/{version}/ui/`；
+3. `UIArt.sga` → `source/{version}/uiart-raw/`，并把**全量** `ui/icons`（约 3500 个图标，含 `common/orders`、`buffs`、`resources` 等）解码到 `source/{version}/ui/icons/`；同时把地图布局、文明旗帜、DLC、背景、熔炉等图像解码到 `source/{version}/ui/images/`；
 4. 把 `source/latest` 重定向到 `source/{version}/`（Junction）。
 
 可用参数（按需组合）：
@@ -90,10 +90,12 @@ $GamePath = 'D:\SteamLibrary\steamapps\common\Age of Empires IV'
 | `-SkipIcons` | 跳过 UIArt.sga（**最省时间**，图标解包最慢） |
 | `-NoJunction` | 不更新 `source/latest` 指向 |
 | `-RemoveTemp` | 转换完成后删除 `attrib-raw` / `uiart-raw` 临时目录 |
-| `-ExtractExtraImages` | 额外导出地图/文明旗帜/DLC 等图标 |
+| `-ExtractExtraImages` | **完整构建必须加**：解码全部 `ui/icons`（含 `common/orders` 等），并额外导出地图、文明旗帜、DLC 等图像。不加时只解码 `ui/icons/races`，`yarn parse` 会因缺少 `ui/icons/common/...` 图标而崩溃 |
 
-> **耗时参考**：`Attrib.sga` 约 3 分钟，`Locale*.sga`（26 个）约 2 分钟，`UIArt.sga`（1.8 GB）
-> 在本机约 45–60 分钟（受杀毒软件/磁盘影响较大）。只做数值与文本更新时建议加 `-SkipIcons` 复用已有图标。
+> **耗时参考**（本机 SSD）：`Attrib.sga` 约 3 分钟，`Locale*.sga`（26 个）约 2 分钟，
+> `UIArt.sga`（1.8 GB，解包 + 全量图标 + 额外图像解码）约 15–20 分钟，整套解包约 25–30 分钟。
+> 杀毒软件与机械磁盘会显著拖慢，必要时把项目目录加入杀软白名单。
+> 只做数值与文本更新时可用 `-SkipAttrib -SkipLocale` 复用已有数据，或 `-SkipIcons` 复用已有图标。
 
 ### 第 2 步：同步上游代码
 
@@ -210,16 +212,24 @@ python -c "import json;u=json.load(open('units/abbasid/archer-2.json',encoding='
 
 # 语言包数量（26 种语言 + locale-index.json）
 Get-ChildItem locales\*.json | Measure-Object
+
+# 产物中不应残留任何未翻译占位文本
+git grep -l --fixed-strings "(translation not found)" -- units buildings technologies upgrades abilities civilizations locales crucible
 ```
 
-预期（17.0.12182）：`__game_version__` 为 `17.0.12182`，`nameCN` 为「步弓手」，
-`locales/` 下 27 个 JSON，`git status` 变更文件约 6000+。
+预期（17.1.12388）：`__game_version__` 为 `17.1.12388`，`nameCN` 为「步弓手」，
+`locales/` 下 27 个 JSON，`git status` 变更文件约 6000+，上面最后一条命令**应无输出**。
+
+> 解析器会处理游戏中缺失的文本：条目缺少名称时回退为 attrib 文件名，缺少描述时省略该字段，
+> 翻译缺失时回退英文或从语言包中省略。若仍有 `(translation not found)` 出现，说明遇到了新的
+> 无可显示信息的 attrib（通常是纯特效控制器），应在 `src/attrib/config.ts` 的 `ignoreForNow`
+> 中排除对应文件。
 
 ### 第 8 步：提交构建产物并发布
 
 ```bash
 git add -A
-git commit -m "build: update data files for 17.0.12182"
+git commit -m "build: update data files for 17.1.12388"
 git push origin custom/main
 ```
 
@@ -246,7 +256,7 @@ git switch feature/zh-hans-localized-fields
 每个产物的 meta 都包含：
 
 ```json
-{ "__note__": "…", "__version__": "0.0.2", "__game_version__": "17.0.12182" }
+{ "__note__": "…", "__version__": "0.0.2", "__game_version__": "17.1.12388" }
 ```
 
 ### fork 专有字段（向后兼容）
@@ -320,8 +330,8 @@ $env:GIT_EDITOR = 'true'
 $env:NODE_OPTIONS = '--max-old-space-size=8192'
 Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 
-# --- 第1步：解包（只更新文本时可加 -SkipIcons） ---
-.\Extract-AOE4Patch.ps1 -GamePath $GamePath
+# --- 第1步：解包（必须带 -ExtractExtraImages；只更新文本时可加 -SkipAttrib -SkipIcons） ---
+.\Extract-AOE4Patch.ps1 -GamePath $GamePath -ExtractExtraImages
 
 # --- 第2-5步：同步上游、变基、推送 feature、重建 custom/main ---
 git sync-upstream
@@ -371,3 +381,5 @@ custom/main ─────────────────── 与 featur
 | `source/latest` 指向错误版本 | 重新运行 `Extract-AOE4Patch.ps1`；Junction 会在脚本末尾更新 |
 | 推送被拒绝（feature 已重写） | 使用 `--force-with-lease`；若远端有他人提交，先 `git fetch` 确认 |
 | 图标缺失/旧图标 | 未解包 `UIArt.sga`（用了 `-SkipIcons`）。去掉该参数重新执行第 1 步 |
+| `ENOENT … ui/icons/common/orders/cancel.png` | 解包时未加 `-ExtractExtraImages`，`ui/icons` 只有 `races`。加上该参数重新解包（或对 `uiart-raw/ui/icons` 单独执行 `dotnet AOEMods.Essence.CLI.dll rrtex-decode <src> <dest> -b`） |
+| 产物里出现 `(translation not found)` | 解析器已对缺失文本做回退/省略；若仍出现，说明遇到了新的无名称、无描述、无图标的 attrib（多为纯特效控制器），在 `src/attrib/config.ts` 的 `ignoreForNow` 里排除对应文件名 |
