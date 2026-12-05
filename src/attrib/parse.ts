@@ -2,7 +2,7 @@ import { existsSync, mkdirSync } from "fs";
 import fs from "fs/promises";
 import path from "path";
 import { ITEM_TYPES, ROOT_FOLDER } from "../lib/config";
-import { getTranslation, getTranslationFormatter, getTranslationRaw, getTargetLocales, resolveTranslationParam, NO_TRANSLATION_FOUND } from "./translations";
+import { getTranslation, getTranslationFormatter, getTranslationRaw, getTargetLocales, resolveTranslationParam, isMissingTranslation, NO_TRANSLATION_FOUND } from "./translations";
 import { parseWeapons } from "./weapons";
 import { ignoreForNow } from "./config";
 import { slugify, cleanDescription } from "../lib/utils/string";
@@ -58,8 +58,8 @@ export async function parseItemFromAttribFile(file: string, data: any, civ: CivC
     if (!type_ext && ebpExts.type_ext) type_ext = ebpExts.type_ext;
 
     const nameId = ui_ext?.ui_contextual_info?.screen_name ?? ui_ext?.screen_name ?? ui_ext?.title;
-    let name = getTranslation(nameId);
-    if (name === NO_TRANSLATION_FOUND) name = file.split("/").pop()!;
+    let name = nameId ? getTranslation(nameId) : NO_TRANSLATION_FOUND;
+    if (isMissingTranslation(name)) name = file.split("/").pop()!;
     const description = parseDescription(ui_ext);
     const attribName = file.split("/").pop()!.replace(".xml", "").replace(".json", "");
 
@@ -71,9 +71,12 @@ export async function parseItemFromAttribFile(file: string, data: any, civ: CivC
     const id = `${baseId}-${age}`;
 
     const displayClassesFormatter = ui_ext?.extra_text ?? ui_ext?.extra_text_formatter;
-    const displayClasses = getTranslationFormatter(displayClassesFormatter)
-      .split(",")
-      .map((x) => x.trim());
+    const displayClasses = displayClassesFormatter
+      ? getTranslationFormatter(displayClassesFormatter)
+          .split(",")
+          .map((x) => x.trim())
+          .filter((x) => x && !isMissingTranslation(x))
+      : [];
 
     const classes = convertClasses(type_ext?.unit_type_list ?? squad_type_ext?.squad_type_list ?? data.upgrade_bag?.upgrade_type ?? []);
 
@@ -105,20 +108,22 @@ export async function parseItemFromAttribFile(file: string, data: any, civ: CivC
         const patch: ItemTranslation = {};
         if (nameId) {
           const locName = getTranslation(nameId, [], locale);
-          if (locName && locName !== NO_TRANSLATION_FOUND && locName !== name) {
+          if (!isMissingTranslation(locName) && locName !== name) {
             patch.name = locName;
           }
         }
         const locDesc = parseDescription(ui_ext, locale);
-        if (locDesc && locDesc !== NO_TRANSLATION_FOUND && locDesc !== description) {
+        if (!isMissingTranslation(locDesc) && locDesc !== description) {
           patch.description = locDesc;
         }
         if (displayClassesFormatter) {
           const locDC = getTranslationFormatter(displayClassesFormatter, locale)
             .split(",")
             .map((x) => x.trim());
-          if (locDC.some((dc, i) => dc !== displayClasses[i])) {
-            patch.displayClasses = locDC;
+          // Keep the English class where a locale has no translation, so placeholders never leak
+          const translated = displayClasses.map((dc, i) => (locDC[i] && !isMissingTranslation(locDC[i]) ? locDC[i] : dc));
+          if (translated.some((dc, i) => dc !== displayClasses[i])) {
+            patch.displayClasses = translated;
           }
         }
         if (type === ITEM_TYPES.BUILDINGS && influences && influences.length > 0) {
@@ -326,9 +331,9 @@ function guessType(file: string, data: any) {
   return undefined;
 }
 
-function getBasedId(name: string, type: ITEM_TYPES, description) {
+function getBasedId(name: string, type: ITEM_TYPES, description?: string) {
   let baseId = slugify(name).trim();
-  if (type === ITEM_TYPES.UPGRADES && description != NO_TRANSLATION_FOUND) baseId = slugify(description).trim().split("-to-").pop()!;
+  if (type === ITEM_TYPES.UPGRADES && description && !isMissingTranslation(description)) baseId = slugify(description).trim().split("-to-").pop()!;
   if (type === ITEM_TYPES.UNITS) baseId = baseId.replace(/^(early|vanguard|veteran|elite|hardened)\-/, "");
   if (type === ITEM_TYPES.ABILITIES) return `ability-${baseId}`;
   return baseId;
@@ -338,8 +343,8 @@ function findExt(data: any, key: string, value: string) {
   return data?.extensions?.find((x) => x[key] === value);
 }
 
-function parseDescription(ui_ext: any, locale = "en") {
-  if (!ui_ext) return locale === "en" ? `not-found-${Math.random()}` : undefined;
+function parseDescription(ui_ext: any, locale = "en"): string | undefined {
+  if (!ui_ext) return undefined;
 
   const { formatter, formatter_arguments } = !!ui_ext.help_text_formatter?.formatter
     ? ui_ext.help_text_formatter
@@ -349,13 +354,15 @@ function parseDescription(ui_ext: any, locale = "en") {
     ? ui_ext.description_formatter
     : { formatter: ui_ext.help_text ?? ui_ext.description, formatter_arguments: [] };
 
+  if (!formatter) return undefined;
+
   const translation = getTranslation(
     formatter,
     formatter_arguments.map((x) => resolveTranslationParam(x, locale)),
     locale
   );
 
-  if (translation === NO_TRANSLATION_FOUND) return locale === "en" ? `not-found-${Math.random()}` : undefined;
+  if (isMissingTranslation(translation)) return undefined;
   return cleanDescription(translation);
 }
 
@@ -497,8 +504,8 @@ function parseInfluences(ui_ext: any, locale = "en") {
         x.description_formatter?.formatter_arguments?.map((arg: any) => resolveTranslationParam(arg, locale)),
         locale
       );
-      if (["influence_buff", "influence_decorator"].includes(x.icon) && str && str !== NO_TRANSLATION_FOUND) {
-        inf.push(str);
+      if (["influence_buff", "influence_decorator"].includes(x.icon) && !isMissingTranslation(str)) {
+        inf.push(str!);
       }
       return inf;
     }, [] as string[]);

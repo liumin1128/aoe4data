@@ -8,12 +8,12 @@ import { writeJson } from "../lib/files/writeData";
 import { getAllItems } from "../lib/files/readData";
 import { optimizeItems, unifyItems } from "../lib/utils/items";
 import { cleanDescription } from "../lib/utils/string";
-import { CIVILIZATION_BY_SLUG, CivConfig, CivSlug } from "../types/civs";
+import { CIVILIZATION_BY_SLUG, CivConfig, CivSlug, CivOverviewItem } from "../types/civs";
 import { Item, ItemSlug, ProductionVariation, RecruitedUnit } from "../types/items";
 import { hardcodedDiscovery, hardcodedDiscoveryCommon, getGameVersion } from "./config";
 import { workarounds } from "./workarounds";
 import { parseItemFromAttribFile, maybeOnKey, copyPatchHistory } from "./parse";
-import { getTranslation as t, setTargetLocales, getTargetLocales, getAvailableLocales } from "./translations";
+import { getTranslation as t, setTargetLocales, getTargetLocales, getAvailableLocales, isMissingTranslation } from "./translations";
 import { applyOverrides, recordItemBundle, recordCivBundle, getLocaleBundles } from "./localize";
 import { getEssenceData, guessAppropriateEssenceFile } from "./essence";
 import { copyIcon } from "./icons";
@@ -363,20 +363,34 @@ async function tryFindFile(race: string, paths: string[]) {
   ).filter(Boolean) as string[];
 }
 
+/**
+ * Builds one civ overview trait entry for a locale.
+ * Missing translations fall back to the English entry (or are dropped) instead of leaking the
+ * "(translation not found)" placeholder into the published data.
+ */
+function buildCivTrait(x: any, locale: string, english?: CivOverviewItem): CivOverviewItem | undefined {
+  const rawTitle = t(x.title, [], locale);
+  const rawDescription = x.description_formatter?.value
+    ? t(x.description_formatter.formatter, x.description_formatter.formatter_arguments, locale)
+    : t(x.description, [], locale);
+
+  const title = isMissingTranslation(rawTitle) ? english?.title : rawTitle;
+
+  if (isMissingTranslation(rawDescription)) {
+    if (english) return { ...english, title: title ?? english.title };
+    return title ? { title } : undefined;
+  }
+
+  const list = rawDescription.startsWith("• ") ? rawDescription.split("• ").map((s) => s.trim()).filter(Boolean) : undefined;
+  if (list && list.length > 0) return { title: title ?? "", list };
+  return { title: title ?? "", description: rawDescription };
+}
+
 function getCivInfo(army_bag: any, bps_race_bag: any, civ?: CivConfig) {
   if (!army_bag || !bps_race_bag) return;
-  const overview = army_bag.ui?.global_traits_summary.map((x) => {
-    const title = t(x.title);
-    const description = x.description_formatter?.value ? t(x.description_formatter.formatter, x.description_formatter.formatter_arguments) : t(x.description);
-    const list = description.startsWith("• ")
-      ? description
-          .split("• ")
-          .map((x) => x.trim())
-          .filter(Boolean)
-      : undefined;
-    if (list) return { title, list };
-    return { title, description };
-  });
+  const summary: any[] | undefined = army_bag.ui?.global_traits_summary;
+  const englishTraits = summary?.map((x) => buildCivTrait(x, "en"));
+  const overview = englishTraits?.filter(Boolean) as CivOverviewItem[] | undefined;
   const civInfo: any = {
     id: civ?.id,
     name: t(bps_race_bag.name),
@@ -393,26 +407,16 @@ function getCivInfo(army_bag: any, bps_race_bag: any, civ?: CivConfig) {
     for (const locale of targetLocales) {
       const patch: any = {};
       const locName = t(bps_race_bag.name, [], locale);
-      if (locName && !locName.startsWith("(translation not found)") && locName !== civInfo.name) patch.name = locName;
+      if (!isMissingTranslation(locName) && locName !== civInfo.name) patch.name = locName;
 
       const locDesc = t(bps_race_bag.description, [], locale);
-      if (locDesc && !locDesc.startsWith("(translation not found)") && locDesc !== civInfo.description) patch.description = locDesc;
+      if (!isMissingTranslation(locDesc) && locDesc !== civInfo.description) patch.description = locDesc;
 
       const locClasses = t(army_bag.ui?.one_liner, [], locale);
-      if (locClasses && !locClasses.startsWith("(translation not found)") && locClasses !== civInfo.classes) patch.classes = locClasses;
+      if (!isMissingTranslation(locClasses) && locClasses !== civInfo.classes) patch.classes = locClasses;
 
-      if (overview) {
-        patch.overview = army_bag.ui?.global_traits_summary.map((x) => {
-          const title = t(x.title, [], locale);
-          const desc = x.description_formatter?.value
-            ? t(x.description_formatter.formatter, x.description_formatter.formatter_arguments, locale)
-            : t(x.description, [], locale);
-          const list = desc.startsWith("• ")
-            ? desc.split("• ").map((s) => s.trim()).filter(Boolean)
-            : undefined;
-          if (list) return { title, list };
-          return { title, description: desc };
-        });
+      if (summary && englishTraits) {
+        patch.overview = englishTraits.map((en, i) => buildCivTrait(summary[i], locale, en)).filter(Boolean) as CivOverviewItem[];
       }
       if (Object.keys(patch).length > 0) {
         civInfo.translations[locale] = patch;
