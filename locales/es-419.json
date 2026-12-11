@@ -17846,13 +17846,15 @@
     "ability-shunshin-1": {
       "description": "Suelta una bomba de humo y reaparece en una ubicación seleccionada.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "description": "Suelta una bomba de humo y reaparece en una ubicación seleccionada.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18117,14 +18119,16 @@
       "name": "Jardín de flores",
       "description": "Planta un jardín de flores que aumenta la velocidad de recolección de los aldeanos cercanos +25 % y la velocidad de ataque de unidades militares que no sean de asedio +25 %.\nEl jardín de flores perdura hasta que se plante uno nuevo.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "Jardín de flores",
       "description": "Planta un jardín de flores que aumenta la velocidad de recolección de los aldeanos cercanos +25 % y la velocidad de ataque de unidades militares que no sean de asedio +25 %.\nEl jardín de flores perdura hasta que se plante uno nuevo.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18874,28 +18878,32 @@
       "name": "Emboscada shinobi",
       "description": "Apunta cerca del bosque sigiloso o de uno de tus edificios para convocar a grupo de shinobi con granadas de Torinoko que aumentan el daño recibido en un 40 % y ralentizan a los enemigos en un 25 % durante 3 segundos\nLos shinobi escaparán después de 45 segundos o si ya usaron sus granadas 3.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "Emboscada shinobi",
       "description": "Apunta cerca del bosque sigiloso o de uno de tus edificios para convocar a grupo de shinobi con granadas de Torinoko que aumentan el daño recibido en un 40 % y ralentizan a los enemigos en un 25 % durante 3 segundos\nLos shinobi escaparán después de 45 segundos o si ya usaron sus granadas 3.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "Explorador shinobi",
       "description": "Revela un radio de 10 casillas durante 20 segundos.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "Explorador shinobi",
       "description": "Revela un radio de 10 casillas durante 20 segundos.",
       "displayClasses": [
-        "Clic primario y después clic primario en la posición"
+        "Clic primario y después clic primario en la posición",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19863,8 +19871,7 @@
           "description": "Los aldeanos descubren abundantes depósitos de galena entre las vetas de oro y las canteras, y extraen plata como un recurso único al minar en esos sitios.\nLos aldeanos extraen plata equivalente a 40 % de oro o piedra minada."
         },
         {
-          "title": "Influencia: Acuñación de plata",
-          "description": "(translation not found) (undefined)"
+          "title": "Influencia: Acuñación de plata"
         },
         {
           "title": "Herrería varangia",

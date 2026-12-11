@@ -33,6 +33,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/units/shinobi-2.png",
+  "nameCN": "帝王时代忍者",
+  "descriptionCN": "达到帝王时代时，提高忍者的生命值和伤害。",
+  "displayClassesCN": [
+    "忍者成长科技"
+  ],
   "effects": [
     {
       "property": "hitpoints",

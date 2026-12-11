@@ -26,6 +26,11 @@
     "mustering-hall"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-dhun-eideann-3.png",
+  "nameCN": "帝王时代低地地标",
+  "descriptionCN": "已建造多个低地地标。低地科技成本进一步降低 50%。",
+  "displayClassesCN": [
+    "低地地标"
+  ],
   "active": "always",
   "auraRange": 12.5,
   "effects": [

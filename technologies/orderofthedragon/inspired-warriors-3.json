@@ -36,6 +36,11 @@
     "regnitz-cathedral"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/inspired-warriors-3.png",
+  "nameCN": "战意激昂",
+  "descriptionCN": "高级教士的移动速度提升 10% 。\n军事单位现可受到高级教士及宗教建筑的鼓舞，使护甲 +1，伤害 +10%。",
+  "displayClassesCN": [
+    "宗教科技"
+  ],
   "effects": [
     {
       "property": "moveSpeed",

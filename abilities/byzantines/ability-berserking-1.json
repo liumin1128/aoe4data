@@ -23,6 +23,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/abilities/ability-berserking-1.png",
+  "nameCN": "狂战士",
+  "descriptionCN": "瓦兰吉卫队换用他们的双手武器，可造成 +6 伤害，持续 30 秒。护甲防护 -4。",
+  "displayClassesCN": [
+    "瓦兰吉狂战士技能"
+  ],
   "active": "manual",
   "auraRange": 6.25,
   "cooldown": 30,

@@ -35,6 +35,11 @@
     "burgrave-palace"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/forlorn-hope-3.png",
+  "nameCN": "敢死队",
+  "descriptionCN": "即使身处绝境，国土佣仆依然无所畏惧。范围效果半径提升 25%。",
+  "displayClassesCN": [
+    "军事科技"
+  ],
   "effects": [
     {
       "property": "areaOfEffect",

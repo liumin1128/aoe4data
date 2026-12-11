@@ -46,6 +46,11 @@
     "mercenary-house"
   ],
   "icon": "https://data.aoe4world.com/images/units/landsknecht-3.png",
+  "nameCN": "国土佣仆",
+  "descriptionCN": "骁勇的无装甲步兵，手持巨型双手剑，适合在混合部队中作战。\n+ 近战攻击可造成范围伤害\n- 生命值低\n- 会受到弓兵克制\n\n可以购买的雇佣兵，每 3 个单位一组，共需消耗 450 橄榄油。\n\n需要西方雇佣兵合同。",
+  "displayClassesCN": [
+    "轻型近战步兵"
+  ],
   "hitpoints": 90,
   "weapons": [
     {

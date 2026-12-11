@@ -27,6 +27,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/abilities/ability-champion-companions-1.png",
+  "nameCN": "冠军剑士同伴",
+  "descriptionCN": "等级 3 选项\n\n可以在兵营训练贞德冠军剑士了。\n获得“伙计们，拿起武器！”，这可将 3 名冠军剑士集结到她身边。\n\n需要 500 经验值。",
+  "displayClassesCN": [
+    "英雄升级选择"
+  ],
   "active": "always",
   "auraRange": 0.0025,
   "effects": []

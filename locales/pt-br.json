@@ -17862,16 +17862,14 @@
       "description": "Soltar uma bomba de fumaça e reaparecer em um local selecionado.",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-shunshin": {
       "description": "Soltar uma bomba de fumaça e reaparecer em um local selecionado.",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-sabotage-1": {
@@ -18137,8 +18135,7 @@
       "description": "Plante um Jardim de Flores que aumenta a taxa de coleta dos aldeões próximos em +25% e a velocidade de ataque de unidades militares que não sejam de cerco em +25%.\nO Jardim de Flores permanecerá ativo até que um novo Jardim de Flores seja plantado.",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-flower-garden": {
@@ -18146,8 +18143,7 @@
       "description": "Plante um Jardim de Flores que aumenta a taxa de coleta dos aldeões próximos em +25% e a velocidade de ataque de unidades militares que não sejam de cerco em +25%.\nO Jardim de Flores permanecerá ativo até que um novo Jardim de Flores seja plantado.",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18900,8 +18896,7 @@
       "description": "Selecione locais próximos a florestas furtivas ou suas construções para convocar um grupo de Shinobi com granadas Torinoko que aumentam o dano sofrido em 40% e desaceleram os inimigos em 25% por 3 segundos.\nOs Shinobi escaparão após 45 segundos ou se usarem suas granadas (3).",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-shinobi-ambush": {
@@ -18909,8 +18904,7 @@
       "description": "Selecione locais próximos a florestas furtivas ou suas construções para convocar um grupo de Shinobi com granadas Torinoko que aumentam o dano sofrido em 40% e desaceleram os inimigos em 25% por 3 segundos.\nOs Shinobi escaparão após 45 segundos ou se usarem suas granadas (3).",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-shinobi-scout-1": {
@@ -18918,8 +18912,7 @@
       "description": "Revela um raio de 10 blocos por 20 segundos.",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-shinobi-scout": {
@@ -18927,8 +18920,7 @@
       "description": "Revela um raio de 10 blocos por 20 segundos.",
       "displayClasses": [
         "Clique com o botão esquerdo e",
-        "em seguida",
-        "clique na posição"
+        "em seguida"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19903,8 +19895,7 @@
           "description": "Os aldeões descobrem abundantes depósitos de galena entre Veios de Ouro e Afloramentos de Pedra e extraem Prata como um recurso exclusivo ao minerar.\nOs aldeões extraem Prata igual a 40% de Ouro ou Pedra extraída."
         },
         {
-          "title": "Influência - Cunhagem de Prata",
-          "description": "(translation not found) (undefined)"
+          "title": "Influência - Cunhagem de Prata"
         },
         {
           "title": "Ferraria Varangiana",

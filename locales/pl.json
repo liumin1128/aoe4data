@@ -17873,16 +17873,14 @@
       "description": "Zrzuć bombę dymną i pojaw się ponownie w wybranym miejscu.",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-shunshin": {
       "description": "Zrzuć bombę dymną i pojaw się ponownie w wybranym miejscu.",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-sabotage-1": {
@@ -18148,8 +18146,7 @@
       "description": "Zasadź ogród kwiatowy, który zwiększa tempo pozyskiwania surowców przez pobliskich mieszkańców o +25% i szybkość ataku nieoblężniczych jednostek wojskowych o +25%.\nOgród kwiatowy będzie istniał aż do posadzenia nowego ogrodu kwiatowego.",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-flower-garden": {
@@ -18157,8 +18154,7 @@
       "description": "Zasadź ogród kwiatowy, który zwiększa tempo pozyskiwania surowców przez pobliskich mieszkańców o +25% i szybkość ataku nieoblężniczych jednostek wojskowych o +25%.\nOgród kwiatowy będzie istniał aż do posadzenia nowego ogrodu kwiatowego.",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18915,8 +18911,7 @@
       "description": "Wyceluj w pobliżu lasu skrywającego lub jednego z twoich budynków, aby wezwać grupę shinobi z granatami torinoko, które zwiększają otrzymywane obrażenia o 40% i spowalniają wrogów o 25% na 3 s.\nShinobi uciekną po 45 s lub jeśli zużyją swoje granaty (3).",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-shinobi-ambush": {
@@ -18924,8 +18919,7 @@
       "description": "Wyceluj w pobliżu lasu skrywającego lub jednego z twoich budynków, aby wezwać grupę shinobi z granatami torinoko, które zwiększają otrzymywane obrażenia o 40% i spowalniają wrogów o 25% na 3 s.\nShinobi uciekną po 45 s lub jeśli zużyją swoje granaty (3).",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-shinobi-scout-1": {
@@ -18933,8 +18927,7 @@
       "description": "Odsłania obszar o promieniu 10 pól na 20 s.",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-shinobi-scout": {
@@ -18942,8 +18935,7 @@
       "description": "Odsłania obszar o promieniu 10 pól na 20 s.",
       "displayClasses": [
         "Kliknij lewym przyciskiem myszy",
-        "a następnie umieść",
-        "klikając lewym przyciskiem myszy"
+        "a następnie umieść"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19918,8 +19910,7 @@
           "description": "Mieszkańcy odkrywają obfite złoża galeny wśród żył złota i skał i pozyskują srebro jako unikalny zasób podczas wydobywania.\nMieszkańcy pozyskują srebro równe 40% wydobytego złota lub kamienia."
         },
         {
-          "title": "Wpływ – Wybijanie srebra",
-          "description": "(translation not found) (undefined)"
+          "title": "Wpływ – Wybijanie srebra"
         },
         {
           "title": "Kowalstwo Waregów",

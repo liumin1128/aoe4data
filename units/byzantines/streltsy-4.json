@@ -45,6 +45,11 @@
     "mercenary-house"
   ],
   "icon": "https://data.aoe4world.com/images/units/streltsy-4.png",
+  "nameCN": "射击军",
+  "descriptionCN": "最强大的远程步兵，还拥有不错的近战能力。静止不动时可提高射速。\n+ 高伤害\n+ 成本低于火枪兵\n- 移动速度较慢\n\n可以购买的雇佣兵，每 3 个单位一组，共需消耗 720 橄榄油。\n\n需要西方雇佣兵合同。",
+  "displayClassesCN": [
+    "中型火药步兵"
+  ],
   "hitpoints": 130,
   "weapons": [
     {

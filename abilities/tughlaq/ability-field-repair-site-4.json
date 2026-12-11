@@ -24,6 +24,9 @@
     "worker-elephant"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-field-repair-site-1.png",
+  "nameCN": "战地修理点",
+  "descriptionCN": "建立一个战地修理点，让攻城器械每 2 秒恢复 4 生命值。",
+  "displayClassesCN": [],
   "active": "manual",
   "auraRange": 1.5,
   "cooldown": 60,

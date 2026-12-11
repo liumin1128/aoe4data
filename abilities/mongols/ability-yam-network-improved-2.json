@@ -23,6 +23,9 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/abilities/ability-yam-1.png",
+  "nameCN": "驿站网络 (已强化)",
+  "descriptionCN": "所有单位都可获得驿站速度光环效果，而非仅限商人和骑兵单位。此效果不适用于攻城器械。",
+  "displayClassesCN": [],
   "effects": [
     {
       "property": "moveSpeed",

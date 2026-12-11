@@ -35,6 +35,12 @@
     "worker-elephant"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/woven-baskets-2.png",
+  "nameCN": "编织篮子",
+  "descriptionCN": "村民资源采集速率 +5%。在工作大象、城镇中心和码头存放的加成资源 +5%。",
+  "displayClassesCN": [
+    "村民、工作大象科技 1/3",
+    "Worker Elephant Technology 1/3"
+  ],
   "effects": [
     {
       "property": "foodGatherRate",

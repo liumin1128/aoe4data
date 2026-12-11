@@ -3380,7 +3380,7 @@
       "description": "创新的野战武器，可发射一连串火箭来破坏防御阵地及成群的敌军部队。\n+ 可对大部分单位造成效果不错的范围伤害\n- 移动速度极慢\n- 不擅长应对包围\n\n从汗国宫殿随机生成。",
       "displayClasses": [
         "攻城、火药",
-        "汗国单位",
+        "Gunpowder",
         "汗国单位"
       ]
     },
@@ -3389,7 +3389,7 @@
       "description": "创新的野战武器，可发射一连串火箭来破坏防御阵地及成群的敌军部队。\n+ 可对大部分单位造成效果不错的范围伤害\n- 移动速度极慢\n- 不擅长应对包围\n\n从汗国宫殿随机生成。",
       "displayClasses": [
         "攻城、火药",
-        "汗国单位",
+        "Gunpowder",
         "汗国单位"
       ]
     },
@@ -18028,14 +18028,16 @@
       "name": "瞬移",
       "description": "投掷烟雾弹，然后在选定的位置重新出现。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "name": "瞬移",
       "description": "投掷烟雾弹，然后在选定的位置重新出现。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18300,14 +18302,16 @@
       "name": "花园",
       "description": "种植一座花园，使附近村民的采集速度 +25%，非攻城军事单位的攻击速度 +25%。\n这座花园会一直存在，直到种植新的花园。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "花园",
       "description": "种植一座花园，使附近村民的采集速度 +25%，非攻城军事单位的攻击速度 +25%。\n这座花园会一直存在，直到种植新的花园。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -19067,28 +19071,32 @@
       "name": "忍者埋伏",
       "description": "瞄准浓密森林附近或其中一座己方建筑，使用鸟之子烟雾弹召唤一群忍者，让敌方承受的伤害 +40%，并让敌方的速度 -25%，持续 3 秒。\n忍者在 45 秒后或用完 3 枚烟雾弹后就会逃走。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "忍者埋伏",
       "description": "瞄准浓密森林附近或其中一座己方建筑，使用鸟之子烟雾弹召唤一群忍者，让敌方承受的伤害 +40%，并让敌方的速度 -25%，持续 3 秒。\n忍者在 45 秒后或用完 3 枚烟雾弹后就会逃走。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "忍者侦察兵",
       "description": "显示以 10 格为半径的一片区域，持续 20 秒。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "忍者侦察兵",
       "description": "显示以 10 格为半径的一片区域，持续 20 秒。",
       "displayClasses": [
-        "单击鼠标左键，然后在目标位置上单击鼠标左键"
+        "单击鼠标左键，然后在目标位置上单击鼠标左键",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -20058,8 +20066,7 @@
           "description": "村民在黄金矿脉和石料露头中发现丰富的方铅矿床，并在开采时将白银作为一种独特资源提取出来。\n村民提取的白银相当于开采的黄金或石料的 40%。"
         },
         {
-          "title": "影响力 - 白银铸造",
-          "description": "(translation not found) (undefined)"
+          "title": "影响力 - 白银铸造"
         },
         {
           "title": "瓦兰吉锻造",

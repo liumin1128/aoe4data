@@ -18028,14 +18028,16 @@
       "name": "정신",
       "description": "연막폭탄을 투척하고 선택한 위치에 다시 나타납니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "name": "정신",
       "description": "연막폭탄을 투척하고 선택한 위치에 다시 나타납니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18300,14 +18302,16 @@
       "name": "꽃 정원",
       "description": "꽃 정원을 배치하면 근처 주민의 채집 속도가 25% 증가하고 비공성 군사 유닛의 공격 속도가 25% 증가합니다.\n꽃 정원은 새로운 꽃 정원을 심을 때까지 지속됩니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "꽃 정원",
       "description": "꽃 정원을 배치하면 근처 주민의 채집 속도가 25% 증가하고 비공성 군사 유닛의 공격 속도가 25% 증가합니다.\n꽃 정원은 새로운 꽃 정원을 심을 때까지 지속됩니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -19067,28 +19071,32 @@
       "name": "시노비 매복병",
       "description": "근처의 은폐 삼림 또는 소유한 건물 중 하나를 대상으로 지정해 3초 동안 받는 피해를 40% 증가시키고 속도를 25% 느리게 만드는 토리노코 수류탄을 소지한 시노비 부대를 소환합니다.\n시노비는 45분이 지나거나 수류탄을 3개 사용한 후 탈출합니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "시노비 매복병",
       "description": "근처의 은폐 삼림 또는 소유한 건물 중 하나를 대상으로 지정해 3초 동안 받는 피해를 40% 증가시키고 속도를 25% 느리게 만드는 토리노코 수류탄을 소지한 시노비 부대를 소환합니다.\n시노비는 45분이 지나거나 수류탄을 3개 사용한 후 탈출합니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "시노비 정찰병",
       "description": "20초 동안 10타일 반경을 표시합니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "시노비 정찰병",
       "description": "20초 동안 10타일 반경을 표시합니다.",
       "displayClasses": [
-        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요"
+        "왼쪽 클릭 후 위치에 왼쪽 클릭하세요",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -20065,8 +20073,7 @@
           "description": "주민은 금 생산지와 석재 생산지에서 풍부한 방연석 매장지를 발견하고 이를 채굴할 때 특별 자원으로 은을 얻을 수 있습니다.\n주민들은 채굴한 금이나 석재의 40%에 해당하는 은을 얻습니다."
         },
         {
-          "title": "영향력 - 은 주조",
-          "description": "(translation not found) (undefined)"
+          "title": "영향력 - 은 주조"
         },
         {
           "title": "바랑인의 대장일",

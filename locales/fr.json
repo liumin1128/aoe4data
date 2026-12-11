@@ -17830,13 +17830,15 @@
     "ability-shunshin-1": {
       "description": "Déposez une bombe fumigène et réapparaissez à un emplacement sélectionné.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "description": "Déposez une bombe fumigène et réapparaissez à un emplacement sélectionné.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18099,14 +18101,16 @@
       "name": "Jardin de fleurs",
       "description": "Place un jardin de fleurs qui augmente le taux de récolte des villageois à proximité de +25 % et la vitesse d'attaque des unités militaires hors siège de 25 %.\nLe jardin de fleurs persiste jusqu'à la plantation d'un nouveau jardin de fleurs.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "Jardin de fleurs",
       "description": "Place un jardin de fleurs qui augmente le taux de récolte des villageois à proximité de +25 % et la vitesse d'attaque des unités militaires hors siège de 25 %.\nLe jardin de fleurs persiste jusqu'à la plantation d'un nouveau jardin de fleurs.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18856,28 +18860,32 @@
       "name": "Embuscade de shinobis",
       "description": "Ciblez un emplacement à proximité d'une forêt dense ou d'un de vos bâtiments pour invoquer un groupe de shinobis armés de grenades torinoko qui augmentent les dégâts subis de 40 % et réduisent la vitesse des ennemis de 25 % pendant 3 secondes.\nLes shinobis prendront la fuite après 45 secondes ou après avoir utilisé leurs 3 grenades.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "Embuscade de shinobis",
       "description": "Ciblez un emplacement à proximité d'une forêt dense ou d'un de vos bâtiments pour invoquer un groupe de shinobis armés de grenades torinoko qui augmentent les dégâts subis de 40 % et réduisent la vitesse des ennemis de 25 % pendant 3 secondes.\nLes shinobis prendront la fuite après 45 secondes ou après avoir utilisé leurs 3 grenades.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "Éclaireur shinobi",
       "description": "Révèle la carte dans un rayon de 10 parcelles pendant 20 secondes.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "Éclaireur shinobi",
       "description": "Révèle la carte dans un rayon de 10 parcelles pendant 20 secondes.",
       "displayClasses": [
-        "Effectuez un clic gauche et un clic gauche sur la position"
+        "Effectuez un clic gauche et un clic gauche sur la position",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19843,8 +19851,7 @@
           "description": "Les villageois découvrent d'abondants gisements de galène parmi les filons d'or et les affleurements de pierre, et extraient de l'argent comme ressource unique en les exploitant.\nLes villageois extraient de l'argent égal à 40 % de l'or ou de la pierre extraite."
         },
         {
-          "title": "Influence - Frappe de l'argent",
-          "description": "(translation not found) (undefined)"
+          "title": "Influence - Frappe de l'argent"
         },
         {
           "title": "Forge varègue",

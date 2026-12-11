@@ -3380,7 +3380,7 @@
       "description": "創新的野戰武器，可發射一連串火箭來破壞防禦陣地及成群的敵軍部隊。\n+ 可對大部分目標造成效果不錯的範圍傷害\n- 移動速度極慢\n- 不擅長應對包圍\n\n從汗國宮殿隨機生成。",
       "displayClasses": [
         "攻城、火藥",
-        "汗國單位",
+        "Gunpowder",
         "汗國單位"
       ]
     },
@@ -3389,7 +3389,7 @@
       "description": "創新的野戰武器，可發射一連串火箭來破壞防禦陣地及成群的敵軍部隊。\n+ 可對大部分目標造成效果不錯的範圍傷害\n- 移動速度極慢\n- 不擅長應對包圍\n\n從汗國宮殿隨機生成。",
       "displayClasses": [
         "攻城、火藥",
-        "汗國單位",
+        "Gunpowder",
         "汗國單位"
       ]
     },
@@ -18028,14 +18028,16 @@
       "name": "瞬身之術",
       "description": "投擲煙霧彈並在所選位置上重新出現。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "name": "瞬身之術",
       "description": "投擲煙霧彈並在所選位置上重新出現。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18300,14 +18302,16 @@
       "name": "花園",
       "description": "種植花園，使附近村民採集效率 +25%，非攻城軍事單位攻擊速度 +25%。\n花園將持續存在，直到種植新花園。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "花園",
       "description": "種植花園，使附近村民採集效率 +25%，非攻城軍事單位攻擊速度 +25%。\n花園將持續存在，直到種植新花園。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -19067,28 +19071,32 @@
       "name": "密探伏擊",
       "description": "指定靠近隱密森林或您任一建築的目標，以召喚一群帶有鳥之子手榴彈的密探，可使敵人承受的傷害提高 40%，並使其緩速 25%，持續 3 秒。\n密探會在 45 秒後，或用完其 3 枚手榴彈後脫離。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "密探伏擊",
       "description": "指定靠近隱密森林或您任一建築的目標，以召喚一群帶有鳥之子手榴彈的密探，可使敵人承受的傷害提高 40%，並使其緩速 25%，持續 3 秒。\n密探會在 45 秒後，或用完其 3 枚手榴彈後脫離。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "密探斥候",
       "description": "揭示 10 格的半徑範圍，持續 20 秒。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "密探斥候",
       "description": "揭示 10 格的半徑範圍，持續 20 秒。",
       "displayClasses": [
-        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵"
+        "按一下滑鼠左鍵，然後在目標位置上按一下滑鼠左鍵",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -20065,8 +20073,7 @@
           "description": "村民在黃金礦脈和石料露頭中發現了豐富的方鉛礦床，並在開採時提取白銀作為獨特資源。\n村民提取的白銀量，等同於所開採黃金或石料的 40%。"
         },
         {
-          "title": "影響力 - 白銀鑄造",
-          "description": "(translation not found) (undefined)"
+          "title": "影響力 - 白銀鑄造"
         },
         {
           "title": "瓦蘭吉鍛造",

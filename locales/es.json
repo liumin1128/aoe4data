@@ -17875,16 +17875,14 @@
       "description": "Suelta una bomba de humo y reaparece en una ubicación seleccionada.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-shunshin": {
       "description": "Suelta una bomba de humo y reaparece en una ubicación seleccionada.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-sabotage-1": {
@@ -18150,8 +18148,7 @@
       "description": "Planta un jardín de flores que aumente la velocidad de recolección de los aldeanos cercanos un 25 % y la velocidad de las unidades militares que no son de asedio un 25 %.\nEl jardín de flores persistirá hasta que se plante un nuevo jardín de flores.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-flower-garden": {
@@ -18159,8 +18156,7 @@
       "description": "Planta un jardín de flores que aumente la velocidad de recolección de los aldeanos cercanos un 25 % y la velocidad de las unidades militares que no son de asedio un 25 %.\nEl jardín de flores persistirá hasta que se plante un nuevo jardín de flores.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18911,8 +18907,7 @@
       "description": "Apunta cerca del bosque sigiloso o de uno de tus edificios para invocar a un grupo de shinobis con granadas torinoko, que aumentan el daño recibido un 40 % y ralentizan a los enemigos en un 25 % durante 3 segundos\nLos shinobi escaparán después de 45 segundos o si usaron sus 3 granadas.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-shinobi-ambush": {
@@ -18920,8 +18915,7 @@
       "description": "Apunta cerca del bosque sigiloso o de uno de tus edificios para invocar a un grupo de shinobis con granadas torinoko, que aumentan el daño recibido un 40 % y ralentizan a los enemigos en un 25 % durante 3 segundos\nLos shinobi escaparán después de 45 segundos o si usaron sus 3 granadas.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-shinobi-scout-1": {
@@ -18929,8 +18923,7 @@
       "description": "Revela un radio de 10 casillas durante 20 segundos.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-shinobi-scout": {
@@ -18938,8 +18931,7 @@
       "description": "Revela un radio de 10 casillas durante 20 segundos.",
       "displayClasses": [
         "Haz clic izquierdo y",
-        "a continuación",
-        "haz clic izquierdo en la posición"
+        "a continuación"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19904,8 +19896,7 @@
           "description": "Los aldeanos descubren abundantes depósitos de galena entre las vetas de oro y los afloramientos de piedra y obtienen plata como un recurso único cuando extraen de ellos.\nLos aldeanos extraen una cantidad de plata igual al 40 % del oro o la piedra extraídos."
         },
         {
-          "title": "Influencia: acuñación de plata",
-          "description": "(translation not found) (undefined)"
+          "title": "Influencia: acuñación de plata"
         },
         {
           "title": "Forja varega",

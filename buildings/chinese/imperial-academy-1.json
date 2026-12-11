@@ -39,6 +39,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/imperial-academy-1.png",
+  "nameCN": "翰林院",
+  "descriptionCN": "附近建筑在存放资源时可额外产生 50% 税收，在生产单位或科技时可额外产生 100% 税收。在此处产生的朝廷命官消耗资源减少 15%，且可在该建筑处存放税收。",
+  "displayClassesCN": [
+    "第二时代 - 影响地标"
+  ],
   "hitpoints": 5000,
   "weapons": [],
   "armor": [

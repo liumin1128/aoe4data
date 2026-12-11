@@ -45,6 +45,11 @@
     "mercenary-house"
   ],
   "icon": "https://data.aoe4world.com/images/units/sipahi-3.png",
+  "nameCN": "老练西帕希骑兵",
+  "descriptionCN": "快速骑兵擅长突袭、侧翼和反制远程单位。可牺牲近战防御来提高攻击速度。\n+ 高移动速度\n+ 擅长对抗远程单位\n- 不擅长对抗近战单位\n- 会受到长矛兵克制\n\n可以购买的雇佣兵，每 3 个单位一组，共需消耗 465 橄榄油。\n\n此雇佣兵只能在建有提供该单位的中立贸易站附近的雇佣兵营房中购买。该单位在贸易站出现的几率为 20%。",
+  "displayClassesCN": [
+    "轻型近战骑兵"
+  ],
   "hitpoints": 175,
   "weapons": [
     {

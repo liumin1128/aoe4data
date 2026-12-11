@@ -32,6 +32,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/technologies/mehter-drums-1.png",
+  "nameCN": "奥斯曼军乐队战鼓",
+  "descriptionCN": "在地标城镇中心生成 2 名梅赫特。梅赫特可使受梅赫特战鼓影响或处于同一阵型的单位移动速度提升 +15%。",
+  "displayClassesCN": [
+    "帝国议会"
+  ],
   "effects": [
     {
       "property": "moveSpeed",

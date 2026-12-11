@@ -24,6 +24,9 @@
     "house-of-wisdom"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-golden-age-tier-1.png",
+  "nameCN": "黄金时代阶层 1",
+  "descriptionCN": "10 建筑：村民的所有资源采集速率 +10%。",
+  "displayClassesCN": [],
   "active": "always",
   "auraRange": 12.5,
   "effects": [

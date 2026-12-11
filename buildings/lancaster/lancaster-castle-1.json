@@ -39,6 +39,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/lancaster-castle-1.png",
+  "nameCN": "兰开斯特城堡",
+  "descriptionCN": "防御地标，每个时代可以集结一次单位。每拥有一座庄园，集结单位所需的资源便减少 50。\n赋予所有庄园 +500 生命值，一个射箭槽炮台，以及至多 5 个村民驻扎位。",
+  "displayClassesCN": [
+    "第二时代：军事地标"
+  ],
   "hitpoints": 5000,
   "weapons": [
     {

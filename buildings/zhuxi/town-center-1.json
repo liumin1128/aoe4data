@@ -41,6 +41,11 @@
     "villager"
   ],
   "icon": "https://data.aoe4world.com/images/buildings/town-center-1.png",
+  "nameCN": "城镇中心",
+  "descriptionCN": "所有资源均可在此存放。可生产村民、侦察兵和官员，并提升最大人口。驻扎时可获得额外攻击。\n每次存放资源、创建单位或研究科技时，都会产生税收。",
+  "displayClassesCN": [
+    "经济和人口建筑"
+  ],
   "hitpoints": 2500,
   "weapons": [],
   "armor": [

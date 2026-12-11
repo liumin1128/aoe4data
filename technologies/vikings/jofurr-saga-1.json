@@ -31,6 +31,11 @@
     "saga-pillars"
   ],
   "icon": "https://data.aoe4world.com/images/abilities/ability-jofurr-saga-1.png",
+  "nameCN": "约弗尔萨迦",
+  "descriptionCN": "通过让村民捕捉或采集野猪、鹿或沿岸鱼类收集 3000 食物来完成此萨迦。\n萨迦奖励：村民采集速度提升 10%，携带容量 +5。",
+  "displayClassesCN": [
+    "信息"
+  ],
   "active": "always",
   "auraRange": 0,
   "effects": []

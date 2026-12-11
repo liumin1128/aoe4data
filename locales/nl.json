@@ -17740,13 +17740,15 @@
     "ability-shunshin-1": {
       "description": "Laat een roofbom vallen en verschijn op een geselecteerde locatie.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "description": "Laat een roofbom vallen en verschijn op een geselecteerde locatie.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18007,14 +18009,16 @@
       "name": "Bloementuin",
       "description": "Plant een bloementuin die de verzamelsnelheid van nabijgelegen dorpelingen met +25% en de aanvalssnelheid van niet-belegeringsmilitairen met +25% verhoogt.\nDe bloementuin blijft bestaan totdat er een nieuwe bloementuin is geplant.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "Bloementuin",
       "description": "Plant een bloementuin die de verzamelsnelheid van nabijgelegen dorpelingen met +25% en de aanvalssnelheid van niet-belegeringsmilitairen met +25% verhoogt.\nDe bloementuin blijft bestaan totdat er een nieuwe bloementuin is geplant.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18768,28 +18772,32 @@
       "name": "Shinobi-hinderlaag",
       "description": "Richt in de buurt van verhullend bos of een van je eigen gebouwen om een groep Shinobi op te roepen met Torinoko-granaten die de opgelopen schade met 40% verhogen en vijanden met 25% vertragen gedurende 3 seconden.\nDe Shinobi ontsnappen na 45 seconden of als ze hun 3 granaten hebben gebruikt.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "Shinobi-hinderlaag",
       "description": "Richt in de buurt van verhullend bos of een van je eigen gebouwen om een groep Shinobi op te roepen met Torinoko-granaten die de opgelopen schade met 40% verhogen en vijanden met 25% vertragen gedurende 3 seconden.\nDe Shinobi ontsnappen na 45 seconden of als ze hun 3 granaten hebben gebruikt.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "Shinobi-verkenner",
       "description": "Geeft een tegelradius van 10 weer gedurende 20 seconden.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "Shinobi-verkenner",
       "description": "Geeft een tegelradius van 10 weer gedurende 20 seconden.",
       "displayClasses": [
-        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie"
+        "Klik met de linkermuisknop en klik vervolgens met de linkermuisknop op de positie",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19763,8 +19771,7 @@
           "description": "Dorpelingen ontdekken overvloedige galenietvoorraden tussen goudaders en steenlagen en winnen zilver als een unieke grondstof wanneer ze daaruit delven. \nDorpelingen winnen zilver ter waarde van 40% van het gedolven goud of steen."
         },
         {
-          "title": "Invloed - Zilvermunten",
-          "description": "(translation not found) (undefined)"
+          "title": "Invloed - Zilvermunten"
         },
         {
           "title": "Varjagen-smeedwerk",

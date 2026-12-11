@@ -32,6 +32,11 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/units/militia-2.png",
+  "nameCN": "帝王时代民兵",
+  "descriptionCN": "达到帝王时代时，提高民兵的生命值、攻击力和护甲。",
+  "displayClassesCN": [
+    "民兵成长科技"
+  ],
   "effects": [
     {
       "property": "hitpoints",

@@ -34,6 +34,11 @@
     "worker-elephant"
   ],
   "icon": "https://data.aoe4world.com/images/technologies/field-repair-site-4.png",
+  "nameCN": "战地修理点",
+  "descriptionCN": "工作大象携带用于建立攻城器械修理点的供给，让附近的攻城器械每 2 秒恢复 4 生命值。",
+  "displayClassesCN": [
+    "工作大象科技"
+  ],
   "effects": [
     {
       "property": "unknown",

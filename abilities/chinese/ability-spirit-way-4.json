@@ -22,9 +22,41 @@
   },
   "producedBy": [],
   "icon": "https://data.aoe4world.com/images/buildings/spirit-way-3.png",
+  "nameCN": "皇陵祖先",
+  "descriptionCN": "当一个王朝单位被杀死时，附近单位的攻击速度 +20%，生命值 +20，持续 10 秒。",
+  "displayClassesCN": [],
   "active": "always",
   "auraRange": 5,
-  "effects": [],
+  "effects": [
+    {
+      "property": "attackSpeed",
+      "select": {
+        "id": [
+          "zhuge-nu",
+          "fire-lancer",
+          "grenadier"
+        ]
+      },
+      "effect": "multiply",
+      "value": 0.83,
+      "type": "ability",
+      "duration": 10
+    },
+    {
+      "property": "healingRate",
+      "select": {
+        "id": [
+          "zhuge-nu",
+          "fire-lancer",
+          "grenadier"
+        ]
+      },
+      "effect": "change",
+      "value": 2,
+      "type": "ability",
+      "duration": 10
+    }
+  ],
   "unlockedBy": [
     "buildings/spirit-way"
   ]

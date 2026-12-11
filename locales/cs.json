@@ -17901,14 +17901,16 @@
       "name": "Šun-šin",
       "description": "Odhoďte dýmovnici a znovu se objevte na vybraném místě.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-shunshin": {
       "name": "Šun-šin",
       "description": "Odhoďte dýmovnici a znovu se objevte na vybraném místě.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-sabotage-1": {
@@ -18173,14 +18175,16 @@
       "name": "Květinová zahrada",
       "description": "Vysadí květinovou zahradu, která zvýší rychlost sběru okolních vesničanů o +25% a rychlost útoku neobléhacích vojenských jednotek o +25%.\nKvětinová zahrada vydrží, dokud není vysazena nová.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-flower-garden": {
       "name": "Květinová zahrada",
       "description": "Vysadí květinovou zahradu, která zvýší rychlost sběru okolních vesničanů o +25% a rychlost útoku neobléhacích vojenských jednotek o +25%.\nKvětinová zahrada vydrží, dokud není vysazena nová.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-siege-repairs-1": {
@@ -18938,28 +18942,32 @@
       "name": "Léčka shinobiů",
       "description": "Vyber místo poblíž hvozdu nebo jedné z tvých budov a přivolej skupinu shinobi s granáty torinoko, které zvyšují utržené poškození o 40 % a zpomalují nepřátele o 25 % po dobu 3 sekund.\nJednotky shinobi utečou buď po 45 sekundách, nebo pokud použijí 3 svých granátů.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-shinobi-ambush": {
       "name": "Léčka shinobiů",
       "description": "Vyber místo poblíž hvozdu nebo jedné z tvých budov a přivolej skupinu shinobi s granáty torinoko, které zvyšují utržené poškození o 40 % a zpomalují nepřátele o 25 % po dobu 3 sekund.\nJednotky shinobi utečou buď po 45 sekundách, nebo pokud použijí 3 svých granátů.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout-1": {
       "name": "Zvěd shinobi",
       "description": "Na 20 sekundy odhalí oblast v rozsahu 10 polí.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-shinobi-scout": {
       "name": "Zvěd shinobi",
       "description": "Na 20 sekundy odhalí oblast v rozsahu 10 polí.",
       "displayClasses": [
-        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo"
+        "Klikni levým tlačítkem a pak klikni levým tlačítkem na požadované místo",
+        "then left click position"
       ]
     },
     "ability-daimyo-estate-influence-1": {
@@ -19926,8 +19934,7 @@
           "description": "Vesničané objevili hojná naleziště galenitu mezi zlatými žilami a v kamenolomech. Při těžbě z nich získávají jako jedinečný zdroj také stříbro.\nVesničané těží stříbro ve výši 40 % vytěženého zlata nebo kamene."
         },
         {
-          "title": "Vliv – Ražba stříbra",
-          "description": "(translation not found) (undefined)"
+          "title": "Vliv – Ražba stříbra"
         },
         {
           "title": "Varjažské kovářství",
