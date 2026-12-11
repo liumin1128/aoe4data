@@ -227,7 +227,7 @@ Get-ChildItem locales\*.json | Measure-Object
 git grep -l --fixed-strings "(translation not found)" -- units buildings technologies upgrades abilities civilizations locales crucible
 ```
 
-预期（17.1.12388）：`__game_version__` 为 `17.1.12388`，`nameCN` 为「步弓手」，
+预期（17.1.12465）：`__game_version__` 为 `17.1.12465`，`nameCN` 为「步弓手」，
 `locales/` 下 27 个 JSON，`git status` 变更文件约 6000+，上面最后一条命令**应无输出**。
 
 > 解析器会处理游戏中缺失的文本：条目缺少名称时回退为 attrib 文件名，缺少描述时省略该字段，
@@ -239,7 +239,7 @@ git grep -l --fixed-strings "(translation not found)" -- units buildings technol
 
 ```bash
 git add -A
-git commit -m "build: update data files for 17.1.12388"
+git commit -m "build: update data files for 17.1.12465"
 git push origin custom/main
 ```
 
@@ -266,7 +266,7 @@ git switch feature/zh-hans-localized-fields
 每个产物的 meta 都包含：
 
 ```json
-{ "__note__": "…", "__version__": "0.0.2", "__game_version__": "17.1.12388" }
+{ "__note__": "…", "__version__": "0.0.2", "__game_version__": "17.1.12465" }
 ```
 
 ### fork 专有字段（向后兼容）
